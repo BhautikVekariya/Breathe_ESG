@@ -1,0 +1,3 @@
+scope,category,activity_value,activity_unit,normalized_value,normalized_unit,emission_factor,emissions_kg_co2e
+Scope 1,Diesel Fuel,500,Liters,500,Liters,2.68,1340
+Scope 1,Petrol Fuel,300,Liters,300,Liters,2.31,693

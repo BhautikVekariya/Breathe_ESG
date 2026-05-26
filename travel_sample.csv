@@ -1,0 +1,3 @@
+scope,category,activity_value,activity_unit,normalized_value,normalized_unit,emission_factor,emissions_kg_co2e
+Scope 3,Flight Travel,1150,km,1150,km,0.15,172
+Scope 3,Hotel Stay,5,nights,5,nights,12,60

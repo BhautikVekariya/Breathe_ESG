@@ -1,0 +1,3 @@
+scope,category,activity_value,activity_unit,normalized_value,normalized_unit,emission_factor,emissions_kg_co2e
+Scope 1,Fuel,100,Liters,100,Liters,2.5,250
+Scope 2,Electricity,200,kWh,200,kWh,0.5,100  
